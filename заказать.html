@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Заказать</title>
+</head>
+<body>
+<header>
+    <nav>
+        <label>
+            <a href="главная.html">Главная</a>
+            <a href="главная.html#comparison">Сравнение с 13 Pro</a>
+            <a href="отзывы.html">Отзывы</a>
+            <a href="заказать.html">Заказать</a>
+        </label>
+    </nav>
+</header>
+<main>
+    <h1>Заказать Iphone 13 Pro Max</h1>
+    <form action="https://webhook.site/b5f7c5b1-2eec-4b27-b2bd-13592715e6f5" method="post">
+        <label>
+            Имя
+            <input type="text" name="name" required>
+        </label>
+        <br> <br>
+        <label>
+            Фамилия
+            <input type="text" name="surname" required>
+        </label>
+        <br> <br>
+        <label for="cod-select">Телефон</label>
+        <select name="cod" id="cod-select">
+            <option value="+375">+375</option>
+            <option value="+7">+7</option>
+            <option value="+380">+380</option>
+        </select>
+        <input type="tel" name="tel" required>
+        <br> <br>
+        <label>
+            Email
+            <input type="email" name="email" required>
+        </label>
+        <br> <br>
+        <label for="memory-select">Объем памяти</label>
+        <select name="memory" id="memory-select">
+            <option value="64">64</option>
+            <option value="256">256</option>
+            <option value="512">512</option>
+        </select>
+        <br> <br>
+        Способ доставки
+        <br>
+        <label>
+            <input type="radio" name="delivery" value="Курьером" required> Курьером
+        </label>
+        <br>
+        <label>
+            <input type="radio" name="delivery" value="Самовывоз" required> Самовывоз
+        </label>
+        <br> <br>
+        Добавить к заказу
+        <br>
+        <label>
+            <input type="checkbox" name="add[]" value="case"> Прозрачный чехол
+        </label>
+        <br>
+        <label>
+            <input type="checkbox" name="add[]" value="MagSafe"> Беспроводное зарядное устройство
+        </label>
+        <br>
+        <label>
+            <input type="checkbox" name="add[]" value="AirPods"> Наушники AirPods
+        </label>
+        <br> <br>
+        Комментарий к заказу
+        <br>
+        <textarea name="comment" cols="30" rows="10"></textarea>
+        <br> <br>
+        <label>
+            <input type="checkbox" name="conditions" value="plus"> Принимаю <a href="https://google.com">условия сайта</a>
+        </label>
+        <br><br>
+        <button type="submit">Заказать</button>
+    </form>
+    <br><br><br>
+    <footer>
+        <hr>
+        <p>Все права защищены</p>
+    </footer>
+</main>
+</body>
+</html>
